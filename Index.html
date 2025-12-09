@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Two Styles Website</title>
+    <link rel="stylesheet" href="styleA.css" id="styleA">
+    <link rel="stylesheet" href="styleB.css" id="styleB" disabled>
+</head>
+<body>
+    <div>
+        <button onclick="switchStyle('styleA')">Style A</button>
+        <button onclick="switchStyle('styleB')">Style B</button>
+    </div>
+
+    <div class="containerA">
+        <div class="box">D</div>
+        <div class="box">E</div>
+        <div class="box">V</div>
+        <div class="box">E</div>
+        <div class="box">L</div>
+        <div class="box last-box">O</div>
+    </div>
+
+    <div class="containerB">
+        <div class="box">A</div>
+        <div class="box">B</div>
+        <div class="box">C</div>
+        <div class="box">D</div>
+        <div class="box">E</div>
+        <div class="box corner-box">F</div>
+    </div>
+
+    <script>
+        function switchStyle(style) {
+            document.getElementById('styleA').disabled = style !== 'styleA';
+            document.getElementById('styleB').disabled = style !== 'styleB';
+        }
+    </script>
+</body>
+</html>
